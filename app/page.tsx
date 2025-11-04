@@ -381,13 +381,13 @@ export default function Home() {
             <h2 className="text-4xl font-bold text-white mb-12 text-center">Contact Us</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="bg-white/10 backdrop-blur-lg p-8 rounded-xl border border-blue-400/30">
-                <Phone className="w-12 h-12 text-cyan-400 mb-4" />
+                { /* <Phone className="w-12 h-12 text-cyan-400 mb-4" /> */}
                 <h3 className="text-xl font-bold text-white mb-2">Phone</h3>
                 <p className="text-blue-200">+91 7020962896</p>
               </div>
               
               <div className="bg-white/10 backdrop-blur-lg p-8 rounded-xl border border-blue-400/30">
-                <Mail className="w-12 h-12 text-cyan-400 mb-4" />
+                {/* <Mail className="w-12 h-12 text-cyan-400 mb-4" /> */}
                 <h3 className="text-xl font-bold text-white mb-2">Email</h3>
                 <p className="text-blue-200">om.patange1997@gmail.com</p>
               </div>
